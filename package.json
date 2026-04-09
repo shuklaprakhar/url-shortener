@@ -1,0 +1,33 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node src/server.ts",
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shuklaprakhar/url-shortener.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shuklaprakhar/url-shortener/issues"
+  },
+  "homepage": "https://github.com/shuklaprakhar/url-shortener#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.3",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
